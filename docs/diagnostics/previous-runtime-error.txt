@@ -1,0 +1,10 @@
+[Solarus] [0] Error: In main: scripts/ceiling_drop_manager.lua:39: attempt to index field 'state' (a nil value)
+stack traceback:
+	[C]: ?
+	scripts/ceiling_drop_manager.lua:39: in main chunk
+	[C]: in function 'require'
+	scripts/meta/map.lua:58: in main chunk
+	[C]: in function 'require'
+	scripts/quest_manager.lua:5: in main chunk
+	[C]: in function 'require'
+	main.lua:5: in main chunk

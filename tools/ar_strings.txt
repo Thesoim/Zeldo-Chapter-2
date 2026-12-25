@@ -1,0 +1,85 @@
+copyright_menu.made_by_fans.line1	هذه اللعبة من صنع المعجبين،
+copyright_menu.made_by_fans.line2	وهي غير تجارية و
+copyright_menu.made_by_fans.line3	لا علاقة لها بشركة نينتندو.
+copyright_menu.solarus_license.line1	سولاروس برنامج حر
+copyright_menu.solarus_license.line2	مرخّص برخصة GPL v3.
+copyright_menu.tloz_trademark.line1	ذا ليجند أوف زيلدا
+copyright_menu.tloz_trademark.line2	علامة تجارية لشركة نينتندو.
+dungeon_0.name	تحدي زيلدو
+dungeon_300.name	برج الذكريات
+menu_title.bags	الكنوز
+menu_title.inventory	الحقيبة
+menu_title.map	الخريطة
+menu_title.options	الخيارات
+menu_title.songs	الأغاني
+options_menu.back	رجوع
+options_menu.cheats_unlocked	تهانينا! لقد فتحت الغش!$اضغط المفاتيح التالية أثناء اللعب:$- P لاستعادة قلوبك.$- I لملء شريط السحر.$- O لملء محفظتك بالمال.$- R للتحرك بأقصى سرعة.$ملاحظة: إن فتحت الغش الآن،$فأعد تشغيل اللعبة لاستخدامه.
+options_menu.language	اللغة
+options_menu.last_option	الغش
+options_menu.link_voice	صوت لينك
+options_menu.link_voice_no	لا
+options_menu.link_voice_yes	نعم
+options_menu.music_volume	الموسيقى
+options_menu.need_achievements	يجب أن تنال كل$الإنجازات لفتح$هذا الخيار...
+options_menu.sound_volume	المؤثرات
+options_menu.title	الخيارات
+options_menu.video_filter	مرشح الفيديو
+options_menu.video_filter_nil	لا
+pause.commands.action	فعل
+pause.commands.action_to_configure	اضغط زر الفعل لتعديل هذا الأمر
+pause.commands.commands	الأوامر
+pause.commands.down	أسفل
+pause.commands.fullscreen	ملء الشاشة
+pause.commands.item_1	الأداة اليسرى
+pause.commands.item_2	الأداة اليمنى
+pause.commands.joypad	ذراع التحكم
+pause.commands.keyboard	لوحة المفاتيح
+pause.commands.left	يسار
+pause.commands.look	النظر حولك
+pause.commands.map	الخريطة
+pause.commands.pause	إيقاف
+pause.commands.press_new_key	اضغط المفتاح الجديد
+pause.commands.right	يمين
+pause.commands.save	حفظ
+pause.commands.sword	هجوم
+pause.commands.title	الأوامر
+pause.commands.up	أعلى
+records_menu.100_percent_rank	المكمّل
+records_menu.back	رجوع
+records_menu.best_time	أفضل وقت:
+records_menu.rank_100_percent	أنهِ اللعبة بنسبة 100%.
+records_menu.rank_speed	أنهِ اللعبة في أقل من ساعة.
+records_menu.rank_ultimate	أنهِ اللعبة في الوضع البطولي$دون أن تموت وبـ 11 قلباً كحد أقصى$ودون قوارير ودون$تحسينات القوة والدفاع.
+records_menu.speed_rank	عدّاء السرعة
+records_menu.title	الإنجازات
+records_menu.ultimate_rank	اللاعب المحترف
+savegames_menu.cancel	إلغاء
+savegames_menu.delete	حذف
+savegames_menu.delete_question	هل أنت متأكد؟
+savegames_menu.heroic_mode_question	الوضع البطولي؟
+savegames_menu.load	تحميل
+savegames_menu.no	لا
+savegames_menu.options	الخيارات
+savegames_menu.records	الإنجازات
+savegames_menu.title	اختيار الملف
+savegames_menu.yes	نعم
+stats_menu.death_count	انتهاء اللعبة: $v
+stats_menu.force_gems	أقمار القوة:
+stats_menu.game_time	مدة اللعب:
+stats_menu.items	الأغراض:
+stats_menu.items_dungeons	أغراض الزنزانات:
+stats_menu.items_equipment	أغراض العتاد:
+stats_menu.items_inventory	أغراض الحقيبة:
+stats_menu.items_main_quest	أغراض المهمة:
+stats_menu.percent	لقد أنجزت $v% من هذه اللعبة!
+stats_menu.pieces_of_heart	قطع القلب:
+stats_menu.side_quests	المهام الجانبية:
+stats_menu.title	الإحصائيات
+touch_menu.title	أزرار اللمس
+touch_menu.size	حجم الأزرار
+touch_menu.opacity	الشفافية
+touch_menu.move	تحريك الأزرار
+touch_menu.reset	استعادة التخطيط
+touch_menu.credits	حقوق البورت
+touch_menu.back	رجوع
+touch_menu.credits_text	بورت أندرويد: The Soim$تيليجرام: t.me/thesoim$الإصدار: v1.0.0$اللعبة الأصلية: ZeldoRetro$المحرك: Solarus (GPL v3)

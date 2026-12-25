@@ -1,0 +1,8 @@
+#pragma once
+#define SOLARUS_MAJOR_VERSION 1
+#define SOLARUS_MINOR_VERSION 6
+#define SOLARUS_PATCH_VERSION 5
+#define SOLARUS_HAVE_OPENGL 1
+#define SOLARUS_HAVE_MKSTEMP 1
+#define SOLARUS_HAVE_UNISTD_H 1
+#define SOLARUS_APP_ID "thesoim.zeldo.chapter2"

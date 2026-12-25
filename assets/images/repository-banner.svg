@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Zelda Chapter 2 — Android Port</title>
+  <desc id="desc">A Dark Pixel-Art Inspired Banner For The Zelda Chapter 2 Android Port.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11152d"/>
+      <stop offset="1" stop-color="#25204b"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8be0ff"/>
+      <stop offset="1" stop-color="#3189d4"/>
+    </linearGradient>
+    <pattern id="pixel-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="330" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="24" fill="url(#pixel-grid)"/>
+  <circle cx="1020" cy="92" r="114" fill="#54bc79" opacity=".11"/>
+  <circle cx="1050" cy="90" r="66" fill="#e5bd55" opacity=".12"/>
+  <path d="M0 260 135 210l97 37 105-70 120 76 120-43 120 50 105-73 125 68 105-38 168 60v63H0Z" fill="#182b48"/>
+  <path d="M0 286 145 250l126 30 112-52 132 49 111-24 123 41 117-57 143 47 115-21 76 21v46H0Z" fill="#246346" opacity=".9"/>
+  <g transform="translate(930 64)" shape-rendering="crispEdges">
+    <path d="M63 0h22v24h-9v28h-8V24h-9V0Z" fill="url(#blade)" stroke="#b9edff" stroke-width="2"/>
+    <path d="M48 49h52v10H48z" fill="#f1c85b" stroke="#fff0b1" stroke-width="2"/>
+    <path d="M68 59h12v48H68z" fill="#8b5b35" stroke="#d6a06a" stroke-width="2"/>
+    <path d="M57 107h34v10H57z" fill="#e5bd55"/>
+    <path d="M65 117h18l-9 17z" fill="#c9d7ed"/>
+  </g>
+  <text x="76" y="112" fill="#f8f4e9" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" letter-spacing="1">Zelda Chapter 2</text>
+  <text x="80" y="158" fill="#9ad6ff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="3">ANDROID PORT · SOLARUS ENGINE</text>
+  <text x="80" y="202" fill="#d9deef" font-family="Arial, Helvetica, sans-serif" font-size="18">Touch Controls · Localized Game Text · Native Android Build</text>
+  <g transform="translate(80 232)" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1">
+    <rect width="126" height="34" rx="17" fill="#2e8e65"/>
+    <text x="63" y="22" fill="#f4fff7" text-anchor="middle">ANDROID</text>
+    <rect x="139" width="116" height="34" rx="17" fill="#3d5290"/>
+    <text x="197" y="22" fill="#f5f7ff" text-anchor="middle">SOLARUS</text>
+    <rect x="268" width="102" height="34" rx="17" fill="#9b7131"/>
+    <text x="319" y="22" fill="#fff8e9" text-anchor="middle">CHAPTER 2</text>
+  </g>
+</svg>

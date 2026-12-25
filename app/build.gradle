@@ -1,0 +1,10 @@
+plugins{id "com.android.application"}
+android{
+ namespace "thesoim.zeldo.chapter2"; compileSdk 35; ndkVersion "27.2.12479018"
+ defaultConfig{applicationId "thesoim.zeldo.chapter2"; minSdk 23; targetSdk 35; versionCode 1; versionName "1.0.0"
+  ndk{abiFilters "armeabi-v7a","arm64-v8a"}
+  externalNativeBuild{cmake{arguments "-DANDROID_STL=c++_shared","-DCMAKE_POLICY_VERSION_MINIMUM=3.5","-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON"; targets "main","SDL2","SDL2_image","SDL2_ttf"}}}
+ externalNativeBuild{cmake{path "jni/CMakeLists.txt"; version "3.22.1"}}
+ androidResources{noCompress "solarus"}
+ buildTypes{release{signingConfig signingConfigs.debug}}
+}
