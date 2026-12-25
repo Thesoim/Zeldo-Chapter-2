@@ -58,11 +58,12 @@ The Repository Includes Application Code, Native Engine Code, Quest Scripts, And
 | Android Application | Java, Android XML Resources |
 | Native Engine And Libraries | C, C++, Objective-C, Objective-C++, Swift |
 | Quest Logic | Lua, Packaged Inside `data.solarus` |
-| Localization And Automation | Python, Bash, Shell, PowerShell |
-| Build System | Gradle With Groovy, CMake, Make, M4, YAML |
-| Vendored Supporting Sources | JavaScript, Perl, HTML, CSS, Cg Shaders, Metal Shaders, Assembly |
+| Localization And Automation | Python, Bash, Shell, PowerShell, Windows Batch |
+| Build System And Configuration | Gradle With Groovy, CMake, Make, M4, XML, YAML |
+| Vendored Supporting Sources | JavaScript, Perl, TeX, Ruby, HTML, CSS, Cg Shaders, Metal Shaders, Assembly |
 
 Most Platform-Specific Sources Belong To The Included Third-Party Libraries; Not All Are Built For Android.
+GitHub's Language Summary Highlights The Largest Source Files. Small Utilities, Build Formats, And Lua Packaged Inside `data.solarus` May Not Appear In That Summary.
 
 ## Build The Android APK
 
